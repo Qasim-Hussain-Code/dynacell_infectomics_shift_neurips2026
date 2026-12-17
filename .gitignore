@@ -1,0 +1,13 @@
+.venv/
+.uv-cache/
+.bootstrap/
+.probe*
+__pycache__/
+.pytest_cache/
+data/cache/
+*.part
+*.tmp
+.mpl/
+.ruff_cache/
+.tmp/
+logs/smoke/

@@ -1,0 +1,16 @@
+mode	step	seconds	peak_rss_bytes	exit_code
+refine	fold_sensitivity	11.064	166453248	0
+refine	correspondence	5.867	144052224	0
+refine	replay	46.633	320487424	0
+refine	pytest	15.904	206159872	0
+refine	verify	16.245	210010112	0
+refine	fold_sensitivity	9.883	165675008	0
+refine	correspondence	5.03	141668352	0
+refine	replay	46.218	316628992	0
+refine	summarize_refinement	7.256	167219200	1
+refine	pytest	8.083	205619200	0
+refine	verify	15.787	209989632	0
+refine	fold_sensitivity	7.503	166297600	0
+refine	correspondence	5.408	142143488	0
+refine	replay	45.556	316669952	0
+refine	summarize_refinement	8.398	166539264	0
